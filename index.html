@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella's Bakery | Premium Custom Cakes in Lagos</title>
+    <meta name="description" content="Order artisanal wedding cakes, birthday cakes, and pastries with free delivery across Lagos">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="assets/images/hero-bg.webp" as="image">
+    <link rel="preload" href="style.css" as="style">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/icons/favicon.ico">
+</head>
+<body>
+    <!-- Header with sticky navigation -->
+    <header class="header">
+        <div class="container">
+            <a href="/" class="logo">
+                <img src="assets/images/logo.svg" alt="Bella's Bakery" width="180">
+            </a>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Our Cakes</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#contact" class="cta-nav">Order Now</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Lagos' Finest <span>Custom Cakes</span></h1>
+                <p class="subtitle">Handcrafted wedding cakes and desserts delivered to your doorstep</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn-primary">View Menu</a>
+                    <a href="https://wa.me/2348123456789?text=I%20want%20to%20order%20a%20cake" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Order
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Animated decorative elements -->
+        <div class="hero-decoration">
+            <img src="assets/icons/sprinkles.svg" class="sprinkle-1" alt="">
+            <img src="assets/icons/sprinkles.svg" class="sprinkle-2" alt="">
+        </div>
+    </section>
+
+    <!-- USP Section -->
+    <section class="usp-section">
+        <div class="container">
+            <div class="usp-grid">
+                <div class="usp-card">
+                    <div class="usp-icon">
+                        <img src="assets/icons/24-hours.svg" alt="24/7 Support" width="50">
+                    </div>
+                    <h3>24/7 Order Support</h3>
+                    <p>We're always available for urgent orders</p>
+                </div>
+                
+                <div class="usp-card">
+                    <div class="usp-icon">
+                        <img src="assets/icons/delivery-truck.svg" alt="Free Delivery" width="50">
+                    </div>
+                    <h3>Free Lagos Delivery</h3>
+                    <p>For orders above ₦25,000</p>
+                </div>
+                
+                <div class="usp-card">
+                    <div class="usp-icon">
+                        <img src="assets/icons/medal.svg" alt="Premium Quality" width="50">
+                    </div>
+                    <h3>Premium Ingredients</h3>
+                    <p>Only the finest imported materials</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Signature Creations</h2>
+                <p class="section-subtitle">Customize any design to match your event theme</p>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Cake 1 -->
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="assets/images/cake-1.webp" alt="Royal Wedding Cake" loading="lazy">
+                        <span class="price-tag">From ₦85,000</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Royal Wedding Cake</h3>
+                        <p>3-tier vanilla cake with edible gold leaf</p>
+                        <a href="#contact" class="btn-outline">Customize This</a>
+                    </div>
+                </div>
+                
+                <!-- Cake 2 -->
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="assets/images/cake-2.webp" alt="Chocolate Fantasy" loading="lazy">
+                        <span class="price-tag">From ₦45,000</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Chocolate Fantasy</h3>
+                        <p>Rich Belgian chocolate with raspberry filling</p>
+                        <a href="#contact" class="btn-outline">Customize This</a>
+                    </div>
+                </div>
+                
+                <!-- More items... -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Clients Say</h2>
+            </div>
+            
+            <div class="testimonial-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"My wedding cake was the talk of the event! Bella's attention to detail is unmatched."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="assets/images/client-1.webp" alt="Adeola B.">
+                        <h4>Adeola B.</h4>
+                        <span>Victoria Island</span>
+                    </div>
+                </div>
+                
+                <!-- More testimonials... -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Order Your Masterpiece?</h2>
+                <p>Book a free consultation with our cake designer</p>
+                <a href="#contact" class="btn-primary">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Contact Us</h2>
+                    <div class="contact-method">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <a href="tel:+2348123456789">+234 812 345 6789</a>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/2348123456789">Send Message</a>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>12 Bakery Avenue, Lekki Phase 1</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Quick Inquiry</h3>
+                    <form id="cakeOrderForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Cake Type</option>
+                                <option>Wedding Cake</option>
+                                <option>Birthday Cake</option>
+                                <option>Custom Design</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary">Get Quote</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/images/logo-white.svg" alt="Bella's Bakery" width="160">
+                    <p>Premium custom cakes since 2018</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Our Cakes</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bella's Bakery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+  </html>
